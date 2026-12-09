@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/whoami.svg" width="860" alt="Terminal com o comando whoami: retrato do Nuryan Sultane feito de código e as suas informações: programador full-stack em Moçambique, stack Laravel, React e TypeScript, projetos nsERP, EduFuturo e nsEDU.">
+  <img src="assets/whoami.svg" width="860" alt="Terminal com o comando whoami: retrato do Nuryan Sultane feito de código e as suas informações: programador full-stack em Moçambique, stack Laravel, React e TypeScript, projetos nsERP, Seaview, EduFuturo e nsEDU.">
 </p>
 
 <p align="center">
@@ -17,7 +17,8 @@
 ### `$ ls ~/projetos`
 
 <p align="center">
-  <a href="https://nuryansultane.github.io/#caso-nserp"><img src="assets/projeto-nserp.svg" width="280" alt="nsERP: sistema de gestão empresarial com vendas, reservas, facturação, stock, pagamentos M-Pesa e loja online. 41 tabelas, 90 ecrãs, mais de 310 testes."></a>
+  <a href="https://nuryansultane.github.io/#caso-nserp"><img src="assets/projeto-nserp.svg" width="280" alt="nsERP: sistema de gestão empresarial com vendas, reservas, facturação, stock, pagamentos M-Pesa e loja online. 55 tabelas, 102 ecrãs, mais de 370 testes."></a>
+  <a href="https://nuryansultane.github.io/#caso-seaview"><img src="assets/projeto-seaview.svg" width="280" alt="Seaview: site de reservas directas em português e inglês e painel de gestão de apartamentos com serviços de hotel, para um cliente, publicado em seaviewapart.com. 60 tabelas, 49 ecrãs, mais de 550 testes."></a>
   <a href="https://nuryansultane.github.io/#caso-edu"><img src="assets/projeto-edufuturo.svg" width="280" alt="EduFuturo Digital: plataforma de ensino online em 4 línguas, com cursos em vídeo, exercícios e certificados. 32 ecrãs, mais de 90 testes."></a>
   <a href="https://nuryansultane.github.io/#caso-nsedu"><img src="assets/projeto-nsedu.svg" width="280" alt="nsEDU: gestão académica com matrículas, notas e pautas, propinas e portal do estudante. Em desenvolvimento."></a>
 </p>
